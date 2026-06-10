@@ -1,0 +1,16 @@
+# STM32CubeIDE Build Artifacts
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+
+# Compiler output files
+*.o
+*.d
+*.su
+*.cyclomatic
+
+# Core IDE files that change based on machine pathing
+.settings/
